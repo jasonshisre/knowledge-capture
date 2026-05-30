@@ -1,0 +1,11 @@
+{
+  "name": "video-knowledge-platform",
+  "private": true,
+  "workspaces": ["infrastructure", "backend", "frontend"],
+  "scripts": {
+    "build:backend": "npm run build --workspace=backend",
+    "build:infra": "npm run build --workspace=infrastructure",
+    "build:frontend": "npm run build --workspace=frontend",
+    "cdk": "npm run cdk --workspace=infrastructure"
+  }
+}
