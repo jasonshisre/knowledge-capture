@@ -1,8 +1,26 @@
+# Dependencies
 node_modules/
-dist/
-cdk.out/
+
+# Build outputs
+backend/dist/
+frontend/dist/
+infrastructure/cdk.out/
+
+# Source maps
 *.js.map
 *.d.ts.map
+
+# Environment files
 .env
 .env.local
-frontend/dist/
+.env.*.local
+
+# OS files
+.DS_Store
+
+# Claude Code
+.claude/
+
+# IDE
+.vscode/
+.idea/
